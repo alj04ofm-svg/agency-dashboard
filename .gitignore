@@ -38,6 +38,15 @@ next-env.d.ts
 .convex/
 .convexhash*
 
+# Large media files — store in Google Drive, not git
+assets/ellaxamamclips/*.MOV
+assets/meme-clips/*.mp4
+assets/memes/**/*.mp4
+*.mov
+*.MOV
+*.mp4
+*.MP4
+
 # Supabase
 supabase/.branches/
 supabase/.functions/
