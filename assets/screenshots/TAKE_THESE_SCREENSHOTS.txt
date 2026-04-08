@@ -1,0 +1,84 @@
+# SCREENSHOTS FOR SOP VIDEO
+# Alex — please take these 7 screenshots and save to this folder
+# Folder: /Users/cam/Desktop/ALJ-HOME/screenshots/
+# After saving, run: python3 ../scripts/make_sop_video_v2.py
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+HOW TO TAKE A SCREENSHOT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Press Cmd + Shift + 5 on your Mac.
+Click "Capture" then drag to select a window or area.
+Or press Cmd + Shift + 3 for full screen.
+Save each as PNG with the exact filename below.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SCREENSHOT 1 — EDITING | DRAFTING TABLE
+Filename: s01_editing_table.png
+Open: airtable.com/appi9PUu4ZqKiOXkw/tblQ7JQSvwzFP1aga
+Show: The full table with the toolbar at top visible.
+      Make sure you can see columns: STATUS, MODEL, NICHE, ACCOUNT, PTP, EDITOR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SCREENSHOT 2 — GROUPING POPUP (EDITING TABLE)
+Filename: s02_editing_grouping.png
+Open: EDITING | DRAFTING tab
+Click: GROUPING button in toolbar
+Show: The grouping popup panel open
+      Ideally with Group 1 = MODEL (A→Z)
+      And Group 2 = PTP APPROVED (☐ untick → ☑ tick)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SCREENSHOT 3 — FILTER POPUP (EDITING TABLE)
+Filename: s03_editing_filter.png
+Open: EDITING | DRAFTING tab
+Click: FILTER button in toolbar
+Show: The filter popup with condition:
+      Field = Editor Assigned
+      Operator = has any of
+      Value = Yssa
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SCREENSHOT 4 — ACCOUNT ACTIVITY CHECKLIST TABLE
+Filename: s04_checklist_table.png
+Open: airtable.com/appi9PUu4ZqKiOXkw/tblKUX8zTJ0EXZYlz
+Show: The full checklist table with toolbar at top.
+      Make sure you can see: MODEL, ACCOUNT, DAY, WEEK, STATUS, OPEN IG columns
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SCREENSHOT 5 — GROUPING POPUP (CHECKLIST)
+Filename: s05_checklist_grouping.png
+Open: ACCOUNT ACTIVITY CHECKLIST tab
+Click: GROUPING button in toolbar
+Show: The grouping popup with all 3 groups set:
+      Group 1 = MODEL (A→Z)
+      Group 2 = ACCOUNTS (A→Z)
+      Group 3 = YEAR WEEK NO. (Week 1 → 52)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SCREENSHOT 6 — FILTER POPUP (CHECKLIST)
+Filename: s06_checklist_filter.png
+Open: ACCOUNT ACTIVITY CHECKLIST tab
+Click: FILTER button in toolbar
+Show: The filter popup with:
+      Field = Assignee
+      Operator = has any of
+      Value = Yssa
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SCREENSHOT 7 — CONTENT GEN REELS TABLE
+Filename: s07_content_gen.png
+Open: airtable.com/appi9PUu4ZqKiOXkw/tblV05GkRHkj86rgo
+Show: The Content Gen Reels posting schedule table
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+AFTER SAVING ALL 7 SCREENSHOTS IN THIS FOLDER:
+Run: python3 ../scripts/make_sop_video_v2.py
+The video will automatically use your screenshots.
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
